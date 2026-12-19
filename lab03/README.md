@@ -1,1 +1,1 @@
-
+This lab was about counting the calls and work done by recursive functions and checking them against recurrences and the Master Theorem. One reuslt that matched the lecture was that the balanced function's count came out to n x log2 n. One result that surprised me was how slow naive Fibonacci is, with about 2.7 million calls for n = 30, while the loop only needs 30 additions. I also didn't expect the short total function to fail on 2,000 numbers.
